@@ -1,0 +1,1 @@
+{"description":"Bounce, Not Reversal: $51,400 by Christmas — make.fun Christmas Day Bitcoin Call entry","license":"MIT","name":"christmas-btc-call","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
